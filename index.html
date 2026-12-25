@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A little Christmas surprise</title>
+<link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Lora:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="music" hidden>Pause music</button>
+
+<section id="intro">
+  <h1>Something is waiting for you, <span class="name"></span></h1>
+  <button id="gift" aria-label="Open your present"><i class="lid"></i><i class="box"></i></button>
+  <p>Tap the present to open it</p>
+</section>
+
+<main id="main" hidden>
+  <section>
+    <h1>Merry Christmas, <span class="name"></span></h1>
+    <p id="hint">I hid a little something in every light. Tap them all.</p>
+    <div id="tree"><div id="star">★</div></div>
+    <p id="reason" aria-live="polite"></p>
+  </section>
+  <section id="end" hidden>
+    <div id="photos"></div>
+    <p id="letter"></p>
+    <p id="sign"></p>
+    <button class="btn" id="hug">Send me a hug</button>
+    <p id="hugged" aria-live="polite"></p>
+  </section>
+</main>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
