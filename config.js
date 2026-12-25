@@ -5,7 +5,7 @@ const CONFIG = {
     "The park. We sat, we talked, and the rest of the world went quiet.",
     "Holding your hand while we walked. I cherish every second of it.",
     "The canteen on the top floor of our college. Our little spot above everything.",
-    "Rain, two people, and tea. I have never wanted a storm to last so long.",
+    "Rain, us and tea. I have never wanted a rain to last so long.",
     "I said “I love you” so many times that day. I meant every single one.",
     "The day the map lied to us and we walked and walked.",
     "Eating under the tree with tired legs and a very full heart.",
